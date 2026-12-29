@@ -1,38 +1,30 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
-  <title>Voxel Vale</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%235ca451'/%3E%3Cpath d='M32 8 54 20 32 32 10 20z' fill='%23a2cf72'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Voxel Survival</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <canvas id="game"></canvas>
-
-  <div id="topbar">
-    <div class="brand"><span class="cube-logo">◆</span><b>VOXEL</b> <em>VALE</em></div>
-    <div class="objective"><span id="objectiveIcon">⚑</span><div><small>OBJETIVO</small><b id="objectiveText">Recolecta 12 bloques de madera</b></div></div>
+<canvas id="game"></canvas>
+<div id="hud">
+  <div id="brand"><span class="logo"></span><div><b>VOXELCRAFT</b><small>SUPERFLAT SURVIVAL</small></div></div>
+  <div id="worldInfo"><span id="coords">X 128 · Y 64 · Z 128</span><span id="time">DÍA 1</span></div>
+</div>
+<div id="crosshair"><i></i><i></i></div>
+<div id="targetName"></div>
+<div id="toast"><b></b><span></span></div>
+<div id="status">
+  <div id="hearts"></div><div id="hunger"></div><div id="armor"></div>
+</div>
+<div id="hotbar"></div>
+<div id="breakBar"><i></i></div>
+<div id="touchControls"><div id="joystick"><div id="stick"></div></div><button id="mineTouch">⛏</button><button id="placeTouch">＋</button></div>
+<div id="inventory" class="panel">
+  <div class="panelBox">
+    <h2>INVENTARIO</h2><div id="craftGrid"><div></div><div></div><div></div><div></div></div><button id="craftBtn">FABRICAR TABLA DE TRABAJO</button>
+    <button class="closeInventory">CERRAR</button>
   </div>
-
-  <div id="stats">
-    <div class="statRow"><span class="statIcon">♥</span><div class="bars"><i id="health"></i></div></div>
-    <div class="statRow"><span class="statIcon hunger">◆</span><div class="bars"><i id="hunger"></i></div></div>
-  </div>
-
-  <div id="crosshair"><i></i><i></i></div>
-  <div id="toast"><b></b><span></span></div>
-
-  <div id="hotbar"></div>
-
-  <div id="controls">
-    <div id="joystick"><div id="stick"></div></div>
-    <button id="mineBtn" class="actionBtn">⛏<small>MINAR</small></button>
-    <button id="placeBtn" class="actionBtn">＋<small>COLOCAR</small></button>
-  </div>
-
-  <div id="pause"><div class="pauseCard"><small>VOXEL VALE</small><h1>Pausa</h1><button id="resume">CONTINUAR</button></div></div>
-
-  <script src="game.js"></script>
-</body>
-</html>
+</div>
+<div id="pause"><div class="menu"><h1>JUEGO PAUSADO</h1><button id="resume">VOLVER AL JUEGO</button><button id="openInv">INVENTARIO</button><small>Opciones · Estadísticas · Guardar mundo</small></div></div>
+<script src="game.js"></script>
+</body></html>
